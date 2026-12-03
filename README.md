@@ -1,79 +1,43 @@
-# Atividades de Kotlin — Desenvolvimento Mobile / Android
+# Atividades de Kotlin
 
-Resolução das atividades postadas em 19/11 na turma **SPL0790102NNA - CCP (Quinta-feira, Noite)**
-— Prof. Emerson Domingos.
+Atividades postadas em 19/11 - turma SPL0790102NNA - CCP (Quinta-feira, Noite)
+Prof. Emerson Domingos
 
-Cada questão está em um arquivo `.kt` independente, com a sua própria função `main()`
-e um comentário no topo explicando o que o exercício pede.
+Cada questao esta em um arquivo separado, com a sua propria funcao `main()`.
 
-## 📁 Estrutura
+## Arrays e Matrizes
 
-```
-atividades-kotlin/
-├── arrays-e-matrizes/src/          # Apostila Prática: Arrays e Matrizes em Kotlin
-└── leitura-escrita-arquivos/src/   # Apostila Prática: Leitura e Escrita de Arquivos (I/O)
-```
-
-## 1. Arrays e Matrizes (10 questões)
-
-### Bloco I — Arrays Unidimensionais
-| # | Questão | Arquivo |
+| # | Questao | Arquivo |
 |---|---------|---------|
-| 1 | Inversão de Vetor (`while`, troca de extremos, sem vetor auxiliar) | `Questao01InversaoDeVetor.kt` |
-| 2 | Busca e Interrupção (`for` + `break`) | `Questao02BuscaEInterrupcao.kt` |
-| 3 | Média de Temperaturas (`DoubleArray`, segundo laço) | `Questao03MediaDeTemperaturas.kt` |
-| 4 | Filtragem de Pares com `step 2` | `Questao04FiltragemDePares.kt` |
-| 5 | Listagem com Índices (`.withIndex()`) | `Questao05ListagemComIndices.kt` |
+| 1 | Inversao de Vetor | `arrays-e-matrizes/Questao01InversaoDeVetor.kt` |
+| 2 | Busca e Interrupcao | `arrays-e-matrizes/Questao02BuscaEInterrupcao.kt` |
+| 3 | Media de Temperaturas | `arrays-e-matrizes/Questao03MediaDeTemperaturas.kt` |
+| 4 | Filtragem de Pares com Step | `arrays-e-matrizes/Questao04FiltragemDePares.kt` |
+| 5 | Listagem com Indices | `arrays-e-matrizes/Questao05ListagemComIndices.kt` |
+| 6 | Soma por Linhas | `arrays-e-matrizes/Questao06SomaPorLinhas.kt` |
+| 7 | Matriz Transposta | `arrays-e-matrizes/Questao07MatrizTransposta.kt` |
+| 8 | Analise de Diagonais | `arrays-e-matrizes/Questao08AnaliseDeDiagonais.kt` |
+| 9 | Identificacao de Zeros com Continue | `arrays-e-matrizes/Questao09ZerosComContinue.kt` |
+| 10 | Boletim de Alunos | `arrays-e-matrizes/Questao10BoletimDeAlunos.kt` |
 
-### Bloco II — Matrizes Bidimensionais
-| # | Questão | Arquivo |
+## Leitura e Escrita de Arquivos
+
+| # | Questao | Arquivo |
 |---|---------|---------|
-| 6 | Soma por Linhas (matriz 3x4) | `Questao06SomaPorLinhas.kt` |
-| 7 | Matriz Transposta (2x3 → 3x2) | `Questao07MatrizTransposta.kt` |
-| 8 | Análise de Diagonais (4x4, diagonal principal) | `Questao08AnaliseDeDiagonais.kt` |
-| 9 | Identificação de Zeros com `continue` (3x3) | `Questao09ZerosComContinue.kt` |
-| 10 | Boletim de Alunos (`Array(3) { DoubleArray(2) }`, `if/else`) | `Questao10BoletimDeAlunos.kt` |
+| 1 | Diario Digital Simples | `leitura-escrita-arquivos/Questao01DiarioDigital.kt` |
+| 2 | Registro Continuo de Logs | `leitura-escrita-arquivos/Questao02RegistroDeLogs.kt` |
+| 3 | Contador de Linhas e Caracteres | `leitura-escrita-arquivos/Questao03ContadorLinhasCaracteres.kt` |
+| 4 | Filtro de Numeros Pares | `leitura-escrita-arquivos/Questao04FiltroNumerosPares.kt` |
+| 5 | Processador de Folha de Pagamento | `leitura-escrita-arquivos/Questao05FolhaDePagamento.kt` |
+| 6 | Validador de Senhas | `leitura-escrita-arquivos/Questao06ValidadorDeSenhas.kt` |
+| 7 | Mesclagem de Arquivos | `leitura-escrita-arquivos/Questao07MesclagemDeArquivos.kt` |
+| 8 | Boletim Escolar Persistente | `leitura-escrita-arquivos/Questao08BoletimPersistente.kt` |
+| 9 | Auditoria de Estoque Critico | `leitura-escrita-arquivos/Questao09AuditoriaEstoque.kt` |
+| 10 | Sistema de Ranking de Jogo | `leitura-escrita-arquivos/Questao10RankingDeJogo.kt` |
 
-## 2. Leitura e Escrita de Arquivos — I/O (10 questões)
+## Como executar
 
-### Nível Iniciante
-| # | Questão | Arquivo |
-|---|---------|---------|
-| 1 | Diário Digital Simples (`readln`, `writeText`, `readText`) | `Questao01DiarioDigital.kt` |
-| 2 | Registro Contínuo de Logs (`appendText`) | `Questao02RegistroDeLogs.kt` |
-| 3 | Contador de Linhas e Caracteres (`exists`, `readLines`) | `Questao03ContadorLinhasCaracteres.kt` |
+No IntelliJ, abra o arquivo da questao e clique na seta verde ao lado de `fun main()`.
 
-### Nível Intermediário
-| # | Questão | Arquivo |
-|---|---------|---------|
-| 4 | Filtro de Números Pares (`numeros.txt` → `pares.txt`) | `Questao04FiltroNumerosPares.kt` |
-| 5 | Processador de Folha de Pagamento — CSV (`split(";")`) | `Questao05FolhaDePagamento.kt` |
-| 6 | Validador de Senhas (`forEachLine` + `continue`) | `Questao06ValidadorDeSenhas.kt` |
-| 7 | Mesclagem de Arquivos (ordenação alfabética) | `Questao07MesclagemDeArquivos.kt` |
-
-### Nível Avançado
-| # | Questão | Arquivo |
-|---|---------|---------|
-| 8 | Boletim Escolar Persistente (matriz → arquivo) | `Questao08BoletimPersistente.kt` |
-| 9 | Auditoria de Estoque Crítico (`continue` + `break` aninhado) | `Questao09AuditoriaEstoque.kt` |
-| 10 | Sistema de Ranking de Jogo (leitura, ordenação e atualização) | `Questao10RankingDeJogo.kt` |
-
-## ▶️ Como executar
-
-**IntelliJ IDEA:** abra a pasta, clique na seta verde ao lado de `fun main()` do arquivo desejado.
-
-**Terminal (kotlinc):**
-```bash
-kotlinc Questao01InversaoDeVetor.kt -include-runtime -d questao01.jar
-java -jar questao01.jar
-```
-
-> Observação: as questões de I/O criam os arquivos `.txt`/`.log` na pasta de trabalho
-> em que o programa é executado. As questões 1 e 10 de I/O leem dados do teclado.
-
-## 📝 Observações
-
-- Os arquivos gerados em tempo de execução (`*.txt`, `*.log`) estão no `.gitignore`.
-- O código usa apenas recursos vistos em aula: `IntArray`, `DoubleArray`, `Array`,
-  laços `for`/`while`, `break`, `continue`, `step`, `.withIndex()`, `if/else`
-  e as funções de `kotlin.io` / `java.io.File`.
+As questoes de leitura e escrita criam arquivos `.txt` e `.log` na pasta do projeto.
+A questao 1 e a questao 10 de arquivos pedem dados pelo teclado.
